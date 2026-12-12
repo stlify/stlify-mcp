@@ -1,0 +1,20 @@
+{
+  "name": "ai.stlify/stlify",
+  "title": "Stlify AI — 3D Printing MCP Server",
+  "description": "Turn a single photo or text prompt into a watertight 3D-printable STL, OBJ, or GLB model from Claude or ChatGPT, check progress, and search free STLs.",
+  "websiteUrl": "https://stlify.ai/3d-printing-mcp",
+  "repository": {
+    "url": "https://github.com/stlify/stlify-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://stlify.ai/api/mcp"
+    }
+  ],
+  "auth": {
+    "type": "oauth2",
+    "scopes": ["account:read", "models:read", "models:create"]
+  }
+}
