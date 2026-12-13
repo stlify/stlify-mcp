@@ -90,3 +90,7 @@ You can also use Stlify's free 3D-printing browser tools with no account require
 - Documentation: [stlify.ai/3d-printing-mcp](https://stlify.ai/3d-printing-mcp)
 - Email: support@stlify.ai
 - Status & Metadata: `https://stlify.ai/.well-known/oauth-protected-resource/api/mcp`
+
+## Print Scale & Multi-Color AMS Reference
+
+See [`docs/bambu-ams-and-scale-guide.md`](docs/bambu-ams-and-scale-guide.md) for practical car/pet print scales (`1:64`, `1:43`, `80–120 mm` figurines), Bambu Studio / OrcaSlicer Colour OBJ vertex-color merge settings, and free browser STL inspection tools.
