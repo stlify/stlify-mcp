@@ -94,3 +94,5 @@ You can also use Stlify's free 3D-printing browser tools with no account require
 ## Print Scale & Multi-Color AMS Reference
 
 See [`docs/bambu-ams-and-scale-guide.md`](docs/bambu-ams-and-scale-guide.md) for practical car/pet print scales (`1:64`, `1:43`, `80–120 mm` figurines), Bambu Studio / OrcaSlicer Colour OBJ vertex-color merge settings, and free browser STL inspection tools.
+
+See [`docs/stl-prep-and-slicer-reference.md`](docs/stl-prep-and-slicer-reference.md) for binary STL byte math, GLB-to-STL unit scaling, OrcaSlicer miniature settings, organic tree supports, and backlit lithophane parameters.
