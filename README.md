@@ -1,5 +1,7 @@
 # Stlify AI — 3D Printing MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/stlify-ai-3d-printing-mcp-f793fb4a/badge.svg)](https://www.tensorblock.co/mcp/servers/stlify-ai-3d-printing-mcp-f793fb4a)
+
 [![Stlify AI MCP connector](https://glama.ai/mcp/connectors/ai.stlify/stlify/badges/score.svg)](https://glama.ai/mcp/connectors/ai.stlify/stlify)
 
 Turn a single photo or text description into a **watertight, 3D-printable STL, OBJ, or GLB model** directly inside **Claude** or **ChatGPT** using the official hosted Stlify AI [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server.
