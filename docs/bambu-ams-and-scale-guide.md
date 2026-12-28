@@ -22,5 +22,5 @@ Practical sizing and slicing reference for 3D models generated from a single pho
 ## Free Browser Utilities (No Account Required)
 
 - [Online STL Viewer & Watertight Checker](https://stlify.ai/stl-viewer)
-- [85+ Free Print-Ready STL Models](https://stlify.ai/free-stl) (e.g. [Free Corgi Dog Figurine STL](https://stlify.ai/free-stl/corgi-dog))
+- [18 Free Print-Ready STL Models](https://stlify.ai/free-stl) (e.g. [Free Corgi Dog Figurine STL](https://stlify.ai/free-stl/corgi-dog))
 - [Free Photo Lithophane Maker](https://stlify.ai/lithophane-maker)

@@ -68,7 +68,7 @@ Turn a single photo or text description into a **watertight, 3D-printable STL, O
 - **Fixed daily limit:** Assistants can spend at most **100 credits/day** (10 standard models) and make at most **40 calls/minute**.
 - **Automatic refunds on failure:** If a model fails to generate, its credits are returned automatically.
 - **Transparent AI output:** Every generated model is created by AI from one photo or description; the back and hidden sides are estimated, so preview the mesh before slicing.
-- **Pricing:** First custom model from **US$1.99** (one-time, no subscription); standard models cost 10 credits (HD +4, Ultra +6, colour +10; multi-colour 3MF export +3).
+- **Pricing:** First custom model **US$1.99** (10 credits), one-time credit packs from **US$5.49** (30 credits), no subscription on web, no free custom model; standard models cost 10 credits (HD +4, Ultra +6, colour +10, up to 4 photos +3; multi-colour 3MF export +3).
 
 ---
 
@@ -80,7 +80,7 @@ You can also use Stlify's free 3D-printing browser tools with no account require
 - **Browser STL Editor** (resize in mm, add round base, hanging loop, or text): [stlify.ai/stl-editor](https://stlify.ai/stl-editor?utm_source=github&utm_medium=referral&utm_campaign=stlify_mcp)
 - **STL Splitter / Slicer** (split large models into parts with connector pins): [stlify.ai/stl-slicer](https://stlify.ai/stl-slicer?utm_source=github&utm_medium=referral&utm_campaign=stlify_mcp)
 - **Free Lithophane Maker** (flat or curved 120° photo lithophanes): [stlify.ai/lithophane-maker](https://stlify.ai/lithophane-maker?utm_source=github&utm_medium=referral&utm_campaign=stlify_mcp)
-- **Free STL Library** (85+ ready-to-print files): [stlify.ai/free-stl](https://stlify.ai/free-stl?utm_source=github&utm_medium=referral&utm_campaign=stlify_mcp) · [stlify/free-stl-models](https://github.com/stlify/free-stl-models)
+- **Free STL Library** (18 ready-to-print files): [stlify.ai/free-stl](https://stlify.ai/free-stl?utm_source=github&utm_medium=referral&utm_campaign=stlify_mcp) · [stlify/free-stl-models](https://github.com/stlify/free-stl-models)
 - **Photo to 3D Studio**: [stlify.ai/create](https://stlify.ai/create?utm_source=github&utm_medium=referral&utm_campaign=stlify_mcp)
 
 ---
